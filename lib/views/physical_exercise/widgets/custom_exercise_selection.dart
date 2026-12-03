@@ -348,7 +348,7 @@ class _CustomExerciseSelectionState extends State<CustomExerciseSelection> {
                     ),
                     TextSpan(
                       text:
-                          ' de mobilidade para ${currentCategory.toString().toLowerCase()}:',
+                          ' de ${currentCategory.toString().toLowerCase()}:',
                       style: GoogleFonts.montserrat(
                         textStyle: const TextStyle(
                           fontSize: 20,
